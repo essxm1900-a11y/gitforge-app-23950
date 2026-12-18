@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حصن المسلم اليومي</string>
+    <string name="tagline">رفيقك في ذكر الله طوال اليوم</string>
+    <string name="add">إضافة ذكر</string>
+    <string name="empty">لا توجد عناصر بعد — اضغط «إضافة ذكر» للبدء</string>
+    <string name="total">الإجمالي</string>
+    <string name="count">العدد</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="field_title">ذكر</string>
+    <string name="field_value">العدد</string>
+    <string name="confirm_delete">هل تريد حذف هذا العنصر؟</string>
+    <string name="deleted">تم الحذف</string>
+    <string name="need_title">اكتب اسمًا أولًا</string>
+    <string name="tap">سبّح</string>
+    <string name="tap_hint">اضغط الزر أو الرقم للعدّ</string>
+    <string name="reset">تصفير</string>
+    <string name="reset_done">تم التصفير</string>
+    <string name="save_total">حفظ المجموع</string>
+    <string name="saved_total">تم حفظ المجموع</string>
+    <string name="total_zero">المجموع: 0</string>
+    <string name="total_label">المجموع</string>
+    <string name="progress_zero">0 / 0</string>
+</resources>
